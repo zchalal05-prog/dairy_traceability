@@ -1,0 +1,23 @@
+Project: Dairy Traceability
+
+Frappe: 15.132.1
+Frappe branch: version-15
+Frappe commit: bbf0eab21ae92782fca79434a4aea45627759115
+
+ERPNext: 15.129.5
+ERPNext branch: version-15
+ERPNext commit: 208e9fd2b8e773413d5ff00c86dc39283496d8f7
+
+Python: 3.12.16
+Node.js: 20.20.2
+Yarn: 1.22.22
+Bench: 5.32.0
+MariaDB: 11.8.10
+
+Frappe Docker commit:
+fb59606e4559f37d12cea0e140e149550b2f7d5e
+
+Site: dairy.localhost
+Application: dairy_traceability
+Application version: 0.0.1
+Developer mode: enabled
