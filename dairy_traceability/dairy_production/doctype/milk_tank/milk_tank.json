@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "autoname": "field:tank_name",
+ "creation": "2026-12-26 21:19:44.956245",
+ "description": "Manage milk storage tanks, including storage capacity, current milk volume, temperature, operational status and warehouse assignment.",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tank_information",
+  "tank_name",
+  "warehouse",
+  "storage_information",
+  "capacity_liters",
+  "current_volume_l",
+  "current_temp_c",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "tank_information",
+   "fieldtype": "Section Break",
+   "label": "Tank Information"
+  },
+  {
+   "description": "Unique name of the milk storage tank.",
+   "fieldname": "tank_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Tank Name",
+   "placeholder": "Tank 01",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Warehouse where the milk tank is located.",
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "storage_information",
+   "fieldtype": "Section Break",
+   "label": "Storage Information"
+  },
+  {
+   "description": "Maximum storage capacity of the milk tank in liters.",
+   "fieldname": "capacity_liters",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Capacity Liters",
+   "non_negative": 1,
+   "placeholder": "1000",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "description": "Current volume of milk stored in the tank in liters.",
+   "fieldname": "current_volume_l",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Current Volume L",
+   "non_negative": 1,
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "description": "Current temperature of the milk in degrees Celsius.",
+   "fieldname": "current_temp_c",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Current Temp C",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "Empty",
+   "description": "Current operational status of the milk tank.",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Empty\nAvailable\nFull\nCleaning\nMaintenance",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-26 22:21:56.883436",
+ "modified_by": "Administrator",
+ "module": "Dairy Production",
+ "name": "Milk Tank",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
