@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Adapted from frappe/frappe_docker (MIT License)
+# https://github.com/frappe/frappe_docker
 import argparse
 import os
 import subprocess
