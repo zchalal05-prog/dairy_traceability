@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "creation": "2026-12-27 20:43:21.889452",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "blend_line_information",
+  "source_batch",
+  "supplier",
+  "volume_liters",
+  "share_pct"
+ ],
+ "fields": [
+  {
+   "fieldname": "blend_line_information",
+   "fieldtype": "Section Break",
+   "label": "Blend Line Information"
+  },
+  {
+   "columns": 3,
+   "description": "Source milk batch used in the blend.",
+   "fieldname": "source_batch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Source Batch",
+   "options": "Batch",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Supplier",
+   "options": "Supplier",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "volume_liters",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Volume Liters",
+   "non_negative": 1,
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "0",
+   "fieldname": "share_pct",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Share Pct",
+   "precision": "2",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-27 21:42:26.418571",
+ "modified_by": "Administrator",
+ "module": "Dairy Production",
+ "name": "Milk Blend Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
