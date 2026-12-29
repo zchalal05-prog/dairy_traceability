@@ -268,10 +268,14 @@ required_apps = ["erpnext"]
 # Shared module initialization
 after_install = "dairy_traceability.setup.ensure_modules"
 after_migrate = "dairy_traceability.setup.ensure_modules"
+
 # Dairy Production - Document Events
 
 doc_events = {
     "Warehouse": {
         "validate": "dairy_traceability.dairy_production.warehouse.validate_warehouse"
+    },
+    "BOM": {
+        "validate": "dairy_traceability.dairy_production.bom.validate_bom"
     }
 }
